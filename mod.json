@@ -1,0 +1,258 @@
+{
+	"geode": "4.6.0",
+	"gd": {
+		"win": "2.2074",
+		"mac": "2.2074"
+	},
+	"version": "v1.2.0",
+	"id": "azzure.intel-optimizer",
+	"name": "Intel Optimizer",
+	"developer": "AZzure",
+	"description": "Optimise Geometry Dash pour les PC Intel (CPU + GPU) : détection auto du processeur et du GPU, profils, Smooth Fix, LDM, plafond FPS, priorité / P-cores, diagnostic Windows.",
+	"tags": [
+		"performance",
+		"utility",
+		"enhancement"
+	],
+	"settings": {
+		"optimizer-enabled": {
+			"type": "bool",
+			"name": "Activer l'optimisation",
+			"default": true
+		},
+		"only-intel": {
+			"type": "bool",
+			"name": "Seulement sur matériel Intel",
+			"description": "Le CPU et le GPU sont vérifiés séparément : les optimisations d'un composant non Intel restent inactives.",
+			"default": true
+		},
+		"notify-non-intel": {
+			"type": "bool",
+			"name": "Notification si le processeur n'est pas Intel",
+			"default": true
+		},
+		"cpu-model": {
+			"type": "string",
+			"name": "Processeur Intel",
+			"description": "<cy>auto</c> = détecté sur l'appareil. Sinon force la famille choisie (liste complète Intel, de 1971 à Core Ultra et Xeon 6).",
+			"default": "auto",
+			"one-of": [
+				"auto",
+				"Intel 4004",
+				"Intel 4040",
+				"Intel 8008",
+				"Intel 8080",
+				"Intel 8085",
+				"Intel iAPX 432",
+				"Intel i860",
+				"Intel i960",
+				"Intel 8086",
+				"Intel 8088",
+				"Intel 80186",
+				"Intel 80188",
+				"Intel 80286",
+				"Intel 80386 / i386",
+				"Intel 80486 / i486",
+				"Pentium (P5 / P54C / P55C MMX)",
+				"Pentium OverDrive",
+				"Pentium Pro",
+				"Pentium II",
+				"Pentium II Xeon",
+				"Pentium III",
+				"Pentium III Xeon",
+				"Pentium 4",
+				"Pentium 4 Extreme Edition",
+				"Pentium D",
+				"Pentium Extreme Edition",
+				"Pentium M",
+				"Celeron classique (2006 et avant)",
+				"Itanium (Merced)",
+				"Itanium 2",
+				"Core Solo",
+				"Core Duo",
+				"Core 2 Solo",
+				"Core 2 Duo",
+				"Core 2 Quad",
+				"Core 2 Extreme",
+				"Pentium Dual-Core",
+				"Core i3/i5/i7/i9 1re génération (Nehalem / Westmere)",
+				"Core i3/i5/i7/i9 2e génération (Sandy Bridge)",
+				"Core i3/i5/i7/i9 3e génération (Ivy Bridge)",
+				"Core i3/i5/i7/i9 4e génération (Haswell)",
+				"Core i3/i5/i7/i9 5e génération (Broadwell)",
+				"Core i3/i5/i7/i9 6e génération (Skylake)",
+				"Core i3/i5/i7/i9 7e génération (Kaby Lake)",
+				"Core i3/i5/i7/i9 8e génération (Coffee Lake / Whiskey Lake)",
+				"Core i3/i5/i7/i9 9e génération (Coffee Lake Refresh)",
+				"Core i3/i5/i7/i9 10e génération (Ice Lake / Comet Lake)",
+				"Core i3/i5/i7/i9 11e génération (Tiger Lake / Rocket Lake)",
+				"Core i3/i5/i7/i9 12e génération (Alder Lake)",
+				"Core i3/i5/i7/i9 13e génération (Raptor Lake)",
+				"Core i3/i5/i7/i9 14e génération (Raptor Lake Refresh)",
+				"Core Ultra Série 1 (Meteor Lake)",
+				"Core Série 1 (Raptor Lake-U Refresh : Core 3/5/7)",
+				"Core Ultra Série 2 (Lunar Lake / Arrow Lake)",
+				"Core Série 2 (Raptor Lake / Bartlett Lake)",
+				"Core Ultra Série 3 (Panther Lake / Nova Lake)",
+				"Atom (Bonnell à Skymont)",
+				"Pentium Gold / Silver",
+				"Celeron moderne (séries G, N, J, U, Y, H)",
+				"Intel Processor (N50, N95, N97, N100, N200, U300)",
+				"Core i3-N300 / N305",
+				"Core i7/i9 Extreme Edition (HEDT)",
+				"Xeon W (W-1200 à W-3300)",
+				"Xeon w3 / w5 / w7 / w9 (Sapphire Rapids-WS)",
+				"Xeon classiques (Prestonia à Dunnington)",
+				"Xeon 3000 / 5000 / 7000 (Nehalem/Westmere)",
+				"Xeon E3 / E5 / E7",
+				"Xeon Scalable (Bronze / Silver / Gold / Platinum)",
+				"Xeon 6 (Sierra Forest / Granite Rapids / Clearwater Forest)",
+				"Xeon D",
+				"Xeon Phi"
+			]
+		},
+		"gpu-model": {
+			"type": "string",
+			"name": "Carte graphique Intel",
+			"description": "<cy>auto</c> = détectée sur l'appareil.",
+			"default": "auto",
+			"one-of": [
+				"auto",
+				"HD Graphics 2500",
+				"HD Graphics 3000",
+				"HD Graphics 4000",
+				"HD Graphics 4200",
+				"HD Graphics 4400",
+				"HD Graphics 4600",
+				"HD Graphics 5500",
+				"HD Graphics 520",
+				"HD Graphics 530",
+				"HD Graphics 620",
+				"HD Graphics 630",
+				"UHD Graphics 600",
+				"UHD Graphics 605",
+				"UHD Graphics 610",
+				"UHD Graphics 620",
+				"UHD Graphics 630",
+				"UHD Graphics 730",
+				"UHD Graphics 770",
+				"Iris Pro Graphics 5200",
+				"Iris Plus Graphics 640",
+				"Iris Plus Graphics 655",
+				"Iris Plus Graphics G7",
+				"Iris Xe Graphics",
+				"Arc A380",
+				"Arc A750"
+			]
+		},
+		"gpu-cores-auto": {
+			"type": "bool",
+			"name": "Cœurs GPU automatiques",
+			"description": "Déduit le nombre de cœurs (unités d'exécution) du modèle détecté/choisi.",
+			"default": true
+		},
+		"gpu-cores": {
+			"type": "int",
+			"name": "Nombre de cœurs GPU",
+			"description": "Utilisé si « Cœurs GPU automatiques » est désactivé (minimum 4).",
+			"default": 24,
+			"min": 4,
+			"max": 512,
+			"control": {
+				"input": true,
+				"arrows": true,
+				"slider": true
+			}
+		},
+		"smooth-fix-off": {
+			"type": "bool",
+			"name": "Désactiver Smooth Fix",
+			"description": "Coupe l'option de GD au démarrage (n'est pas remise automatiquement si tu décoches).",
+			"default": true
+		},
+		"ldm": {
+			"type": "string",
+			"name": "Low Detail Mode (LDM)",
+			"description": "auto = activé sur les processeurs/GPU faibles. on/off = forcé.",
+			"default": "auto",
+			"one-of": [
+				"auto",
+				"on",
+				"off"
+			]
+		},
+		"fps-auto-cap": {
+			"type": "bool",
+			"name": "Plafond FPS propre (si « illimité »)",
+			"description": "Si les FPS de GD sont illimités ou trop hauts, plafonne à 240 (CPU faibles) ou 360 (autres) pour ne pas saturer le thread principal.",
+			"default": true
+		},
+		"game-fps": {
+			"type": "int",
+			"name": "Limite FPS en jeu (manuel)",
+			"description": "0 = automatique / ne pas toucher.",
+			"default": 0,
+			"min": 0,
+			"max": 1000,
+			"control": {
+				"input": true,
+				"arrows": true,
+				"slider": false
+			}
+		},
+		"menu-fps": {
+			"type": "int",
+			"name": "Limite FPS dans les menus",
+			"description": "0 = automatique selon le profil GPU (60 FPS pour les GPU faibles/moyens).",
+			"default": 0,
+			"min": 0,
+			"max": 360,
+			"control": {
+				"input": true,
+				"arrows": true,
+				"slider": false
+			}
+		},
+		"particles-auto": {
+			"type": "bool",
+			"name": "Particules automatiques",
+			"default": true
+		},
+		"particles-percent": {
+			"type": "int",
+			"name": "Particules (%)",
+			"description": "Utilisé si « Particules automatiques » est désactivé.",
+			"default": 100,
+			"min": 0,
+			"max": 100,
+			"control": {
+				"input": true,
+				"arrows": true,
+				"slider": true
+			}
+		},
+		"vsync": {
+			"type": "string",
+			"name": "VSync (Windows)",
+			"description": "auto = ne pas toucher.",
+			"default": "auto",
+			"one-of": [
+				"auto",
+				"on",
+				"off"
+			]
+		},
+		"high-priority": {
+			"type": "bool",
+			"name": "Priorité CPU Haute (Windows)",
+			"description": "Passe GD en priorité Haute (jamais Temps réel). Redémarrer GD pour annuler.",
+			"default": false
+		},
+		"pin-pcores": {
+			"type": "bool",
+			"name": "Forcer GD sur les P-cores (Windows, Intel hybride)",
+			"description": "Équivalent de Process Lasso. Ne fait rien si le CPU n'est pas hybride. Redémarrer GD pour annuler.",
+			"default": false
+		}
+	}
+}
