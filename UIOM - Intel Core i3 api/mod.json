@@ -1,0 +1,15 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"mac": "2.2091"
+	},
+	"id": "azzure.uiom-intel-core-i3-api",
+	"name": "UIOM - Intel Core i3 api",
+	"version": "v1.0.0-beta",
+	"developer": "AZzure",
+	"description": "this api is required to use UIOM in a intel core i3 PC",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	}
+}
