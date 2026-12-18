@@ -1,3 +1,7 @@
+# v1.2.2-Intel
+* patch for 2.209
+* fixed intel® Xeon®
+
 # v1.2.0-Intel
 
 * ON/OFF Switch In Graphic Settings
